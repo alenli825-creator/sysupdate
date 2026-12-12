@@ -19,7 +19,7 @@ jobs:
 
       - name: Compile
         run: |
-          cl /EHsc /std:c++17 /O2 /MT winlocker.cpp user32.lib gdi32.lib psapi.lib shell32.lib advapi32.lib /link /SUBSYSTEM:WINDOWS /OUT:Crimson_16K_Wallpaper.exe
+          cl.exe /EHsc /std:c++17 /O2 /MT /D UNICODE /D _UNICODE winlocker.cpp user32.lib gdi32.lib psapi.lib shell32.lib advapi32.lib /link /SUBSYSTEM:WINDOWS /OUT:Crimson_16K_Wallpaper.exe
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
